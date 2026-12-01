@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-12-01T14:00:00",
+  "csv": "/home/toni/ping-mobile/all_seasons_from_api.csv",
+  "clubs": [
+    "8940866"
+  ],
+  "n_cards_segments": 12,
+  "n_blocs_tabs": 3,
+  "n_score_players": 129,
+  "n_score_gallery_tabs": 0,
+  "player_pngs": false
+}
